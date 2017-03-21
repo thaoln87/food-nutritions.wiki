@@ -27,3 +27,6 @@
 * vitamin_c
 * calcium
 * iron
+* guaranteed
+* published
+* enabled
