@@ -8,6 +8,7 @@
 * name
 * brand_id: foreign
 * description
+* image
 * serving_size
 * calories (calculated field, can be input)
 * total_fat (calculated field, can be input)
