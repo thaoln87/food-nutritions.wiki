@@ -6,6 +6,7 @@
 `Food` table:
 * id: increment
 * name
+* brand_id: foreign
 * description
 * serving_size
 * calories (calculated field, can be input)
