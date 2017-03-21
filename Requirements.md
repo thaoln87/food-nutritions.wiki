@@ -1,3 +1,27 @@
 # Food feature
 
+## Create
 ![New food](https://github.com/thaoln87/food-nutritions/blob/master/wiki_images/newFood.JPG)
+
+`Food` table:
+* id: increment
+* name
+* description
+* serving_size
+* calories (calculated field, can be input)
+* total_fat (calculated field, can be input)
+* saturated (unhealthy)
+* polyunsaturated (healthy)
+* monounsaturated (healthy)
+* trans (unhealthy)
+* cholesterol
+* sodium
+* potassium
+* total_carbs (calculated field, can be input)
+* dietary_fiber
+* sugars
+* protein
+* vitamin_a
+* vitamin_c
+* calcium
+* iron
