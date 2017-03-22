@@ -35,7 +35,7 @@
 * enabled
 
 ```php
-php artisan make:migration:schema create_foods_table --schema="name:string, brand_id:integer:unsigned:foreign, description:text, image:string, serving:string, serving_per_container:integer, calories:integer, total_fat:integer, saturated:integer, polyunsaturated:integer, monounsaturated:integer, trans:integer, cholesterol:integer, sodium:integer, potassium:integer, total_carbs:integer, dietary_fiber:integer, sugar:integer, protein:integer, vitamin_a:integer, vitamin_c:integer, calcium:integer, iron:integer, guaranteed:boolean:default(false),published:boolean:default(false), enabled:boolean:default(true)"
+php artisan make:migration:schema create_foods_table --schema="name:string, brand_id:integer:nullable:unsigned:foreign, description:text:nullable, image:string:nullable, serving:string, serving_per_container:integer, calories:integer:default(0), total_fat:integer:default(0), saturated:integer:default(0), polyunsaturated:integer:default(0), monounsaturated:integer:default(0), trans:integer:default(0), cholesterol:integer:default(0), sodium:integer:default(0), potassium:integer:default(0), total_carbs:integer:default(0), dietary_fiber:integer:default(0), sugar:integer:default(0), protein:integer:default(0), vitamin_a:integer:default(0), vitamin_c:integer:default(0), calcium:integer:default(0), iron:integer:default(0), guaranteed:boolean:default(false),published:boolean:default(false), enabled:boolean:default(true)"
 
 ```
 
