@@ -3,6 +3,8 @@
 ## Create
 ![New food](https://github.com/thaoln87/food-nutritions/blob/master/wiki_images/newFood.JPG)
 
+**Note: we have not implemented add food to diary feature yet**
+
 `Food` table:
 * id: increment
 * name
