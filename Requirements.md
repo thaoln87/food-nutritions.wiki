@@ -33,6 +33,10 @@
 * published
 * enabled
 
+`Brand` table:
+* id
+* name
+
 ## Search
 
 ![Search food page](https://github.com/thaoln87/food-nutritions/blob/master/wiki_images/searchFood.JPG)
