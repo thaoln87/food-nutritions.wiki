@@ -12,6 +12,7 @@
 * description
 * image
 * serving_size
+* serving_per_container
 * calories (calculated field, can be input)
 * total_fat (calculated field, can be input)
 * saturated (unhealthy)
