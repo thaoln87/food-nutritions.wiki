@@ -39,10 +39,10 @@ php artisan make:migration:schema create_foods_table --schema="name:string, bran
 
 ```
 
-**Rules:**
-* enabled: cannot view/search food if it is disabled
-* guaranteed: need to define the rules so that a food can be set to "guaranteed"
-* published: if it's not published, only creating user and admin can see
+> **Rules:**
+> * enabled: cannot view/search food if it is disabled
+> * guaranteed: need to define the rules so that a food can be set to "guaranteed"
+> * published: if it's not published, only creating user and admin can see
 
 
 `Brand` table:
