@@ -11,7 +11,7 @@
 * brand_id: foreign
 * description
 * image
-* serving_size
+* serving
 * serving_per_container
 * calories (calculated field, can be input)
 * total_fat (calculated field, can be input)
@@ -40,6 +40,10 @@ php artisan make:migration:schema create_foods_table --schema="name:string, bran
 ```
 
 > **Rules:**
+> * serving:
+>    * serving is `100 abc` -> list options is [`100 abc`, `1 abc`]
+>    * serving is `250 abc` (> 100) -> list options is [`250 abc`, `100 abc`, `1 abc`]
+>    * serving is `1/2 abc` (< 1) -> list options is [`1/2 abc`, `1 abc`]
 > * enabled: cannot view/search food if it is disabled
 > * guaranteed: need to define the rules so that a food can be set to "guaranteed"
 > * published: if it's not published, only creating user and admin can see
